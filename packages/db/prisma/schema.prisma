@@ -1,0 +1,11 @@
+// Minimal Prisma schema scaffold for KodNestCareers.
+// Extend this with real models in later iterations.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}

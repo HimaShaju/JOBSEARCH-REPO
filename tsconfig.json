@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "es2019",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "baseUrl": ".",
+    "paths": {
+      "@kodnestcareers/db": ["packages/db/src"],
+      "@kodnestcareers/events": ["packages/events/src"],
+      "@kodnestcareers/shared/*": ["packages/shared/src/*"],
+      "@kodnestcareers/config": ["packages/config/src"],
+      "@kodnestcareers/ai-gateway": ["packages/ai-gateway/src"],
+      "@kodnestcareers/modules/*": ["packages/modules/*/src"]
+    }
+  },
+  "include": ["apps", "packages", "infra", "scripts"]
+}

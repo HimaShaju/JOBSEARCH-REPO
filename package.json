@@ -1,0 +1,14 @@
+{
+  "name": "kodnest-careers-monorepo",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "echo \"No lint command configured\"",
+    "test": "turbo test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
